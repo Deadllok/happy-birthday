@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С днём рождения, моя любимая</title>
+  <meta name="description" content="Маленький сайт с большим поздравлением — для тебя.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Фоновые эффекты -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient--top" aria-hidden="true"></div>
+  <div class="ambient ambient--bottom" aria-hidden="true"></div>
+
+  <!-- Шапка -->
+  <header class="site-header" id="header">
+    <a class="brand" href="#top">Для тебя <span aria-hidden="true">✦</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#top">Главная</a>
+      <a href="#letter">Письмо</a>
+      <a href="#moments">Моменты</a>
+      <a href="#wishes">Пожелания</a>
+    </nav>
+    <a class="btn btn--pill btn--small" href="#surprise">Сюрприз <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__frame" id="hero-frame">
+        <div class="hero__content reveal">
+          <p class="eyebrow">Сегодня — твой день</p>
+          <h1 id="hero-title">С днём<br>рождения,<br><em>моя любимая</em></h1>
+          <p class="hero__text">
+            Это страница для тебя. Просто потому, что ты заслуживаешь
+            красивых слов и немного магии — каждый день.
+          </p>
+          <a class="btn btn--pill" href="#letter">Открыть письмо <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="hero__art" id="hero-art" aria-hidden="true">
+          <div class="halo"></div>
+          <svg class="butterfly" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <!-- крылья -->
+              <path d="M300 272C256 196 176 148 126 180C74 214 100 296 180 328C226 348 272 332 300 310Z"/>
+              <path d="M300 272C344 196 424 148 474 180C526 214 500 296 420 328C374 348 328 332 300 310Z"/>
+              <path d="M300 316C266 352 216 402 244 452C268 494 306 474 300 420Z"/>
+              <path d="M300 316C334 352 384 402 356 452C332 494 294 474 300 420Z"/>
+              <!-- прожилки -->
+              <path d="M292 292C250 250 196 216 146 202" opacity=".55"/>
+              <path d="M292 304C238 290 182 282 128 250" opacity=".4"/>
+              <path d="M284 322C230 326 176 314 130 276" opacity=".35"/>
+              <path d="M308 292C350 250 404 216 454 202" opacity=".55"/>
+              <path d="M308 304C362 290 418 282 472 250" opacity=".4"/>
+              <path d="M316 322C370 326 424 314 470 276" opacity=".35"/>
+              <!-- тело -->
+              <path d="M300 208C294 260 294 360 300 428C306 360 306 260 300 208Z" fill="currentColor" fill-opacity=".12"/>
+              <path d="M297 212C279 174 256 152 236 146" opacity=".8"/>
+              <path d="M303 212C321 174 344 152 364 146" opacity=".8"/>
+              <circle cx="236" cy="146" r="3.5" fill="currentColor" stroke="none"/>
+              <circle cx="364" cy="146" r="3.5" fill="currentColor" stroke="none"/>
+            </g>
+          </svg>
+          <span class="sparkle sparkle--1">✦</span>
+          <span class="sparkle sparkle--2">✧</span>
+          <span class="sparkle sparkle--3">✦</span>
+          <span class="sparkle sparkle--4">·</span>
+          <p class="hero__art-caption">for you, always</p>
+        </div>
+
+        <span class="hero__index" aria-hidden="true">01 / 04</span>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true"><span>листай вниз</span><i></i></div>
+    </section>
+
+    <!-- Письмо -->
+    <section class="letter section" id="letter" aria-labelledby="letter-title">
+      <div class="letter__inner">
+        <div class="letter__copy reveal">
+          <p class="eyebrow eyebrow--dark">Письмо для тебя</p>
+          <h2 id="letter-title">Если бы я мог<br>сказать <em>одним словом</em></h2>
+          <p>
+            Но увы я не знаю такое слово, которое вместило бы всё:
+            твои незабываемые глаза, наши разговоры до ночи, твои «посмотрим» и даже
+            те дни, когда просто рядом было тихо и хорошо.
+          </p>
+          <p>
+            Так что пусть этим словом будет «спасибо». Спасибо, что ты есть.
+            Спасибо, что именно ты. Спасибо за каждый новый день, который я
+            могу назвать своим — потому что в нём есть ты.
+          </p>
+          <p class="signature">С любовью, <span> Матвей</span></p>
+        </div>
+
+        <figure class="letter__media reveal">
+          <div class="photo-slot photo-slot--portrait">
+            <img class="photo-slot__img" src="assets/4.jpg" alt="Мой любимый кадр" style="object-position: 60% 42%">
+          </div>
+          <figcaption>Мой любимый кадр <span>↗</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Моменты -->
+    <section class="moments section" id="moments" aria-labelledby="moments-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Моменты</p>
+        <h2 id="moments-title">Кадры, которые<br><em>я берегу</em></h2>
+        <p class="section-head__text">Каждая фотография — это маленький кусочек нашего времени. Вот некоторые из них.</p>
+      </div>
+
+      <div class="moments__grid">
+        <article class="moment reveal">
+          <span class="moment__number">01</span>
+          <div class="moment__frame">
+            <img class="moment__img" src="assets/5.jpg" alt="Незабываемый кадр — мы вместе">
+          </div>
+          <p class="moment__caption">Первый не забываемый кадр <span>↗</span></p>
+        </article>
+        <article class="moment reveal">
+          <span class="moment__number">02</span>
+          <div class="moment__frame">
+            <img class="moment__img" src="assets/2.jpg" alt="Что-то необычное" style="object-position: 50% 45%">
+          </div>
+          <p class="moment__caption">Что то необычное <span>↗</span></p>
+        </article>
+        <article class="moment reveal">
+          <span class="moment__number">03</span>
+          <div class="moment__frame moment__frame--collage">
+            <img class="moment__img moment__img--main" src="assets/6.jpg" alt="Просто ты" style="object-position: 52% 50%">
+            <img class="moment__img moment__img--inset" src="assets/1.jpg" alt="Ещё одно фото — просто ты">
+          </div>
+          <p class="moment__caption">Просто ты <span>↗</span></p>
+        </article>
+        <article class="moment reveal">
+          <span class="moment__number">04</span>
+          <div class="moment__frame moment__frame--collage">
+            <img class="moment__img moment__img--main" src="assets/3.jpg" alt="И всё впереди">
+            <img class="moment__img moment__img--inset" src="assets/5.jpg" alt="Наш кадр — и всё впереди">
+          </div>
+          <p class="moment__caption">И всё впереди <span>↗</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Пожелания -->
+    <section class="wishes section" id="wishes" aria-labelledby="wishes-title">
+      <div class="wishes__quote reveal">
+        <p class="eyebrow">Мои три желания</p>
+        <h2 id="wishes-title">Пусть в этом году<br>у тебя будет <em>всё</em></h2>
+      </div>
+
+      <div class="wishes__grid">
+        <article class="wish reveal">
+          <span class="wish__icon" aria-hidden="true">✧</span>
+          <h3>Здоровья</h3>
+          <p>Чтобы каждое утро начиналось с лёгкости, а сон был спокойным.</p>
+        </article>
+        <article class="wish reveal">
+          <span class="wish__icon" aria-hidden="true">✦</span>
+          <h3>Радости</h3>
+          <p>Чтобы смеялась часто — даже по мелочам, даже просто так.</p>
+        </article>
+        <article class="wish reveal">
+          <span class="wish__icon" aria-hidden="true">✧</span>
+          <h3>Сбывшихся мечтаний</h3>
+          <p>Чтобы всё задуманное нашло свою дорогу к тебе — точно и вовремя.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Сюрприз -->
+    <section class="surprise section" id="surprise" aria-labelledby="surprise-title">
+      <div class="surprise__card reveal" id="surprise-card">
+        <div class="surprise__text">
+          <p class="eyebrow eyebrow--dark">Осталось одно</p>
+          <h2 id="surprise-title">Ещё кое-что<br><em>для тебя</em></h2>
+        </div>
+        <button class="btn btn--pill btn--dark" type="button" id="surprise-btn" aria-expanded="false" aria-controls="secret-message">
+          Нажми сюда <span aria-hidden="true">✦</span>
+        </button>
+        <div class="secret" id="secret-message" aria-hidden="true">
+          <p>С днём рождения, моя дорогая.</p>
+          <p>Спасибо, что ты в моей жизни. Я тебя очень люблю. <span aria-hidden="true">♥</span></p>
+        </div>
+        <div class="hearts" id="hearts" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Сделано с любовью <span aria-hidden="true">♥</span></span>
+    <span class="site-footer__year"></span>
+  </footer>
+
+  <!-- Просмотр фотографии -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Закрыть фото">×</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
